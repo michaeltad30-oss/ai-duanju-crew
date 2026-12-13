@@ -97,6 +97,6 @@ python tools/prompt_lint.py examples/视频_第1批_v001.md --allow examples/放
 ## 来源和许可
 
 - 哪些是自己的、哪些是学来的，见 [致谢与来源](致谢与来源.md)。
-- 文档按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 分享，`tools/` 下的代码按 MIT 许可，详见 [LICENSE](LICENSE)。
+- 文档和模板按 CC BY 4.0 分享，见 [LICENSE-docs.md](LICENSE-docs.md)；`tools/` 下的代码按 MIT 许可，见 [LICENSE](LICENSE)。
 
 如果这套东西帮你省了积分，欢迎点个 Star，也欢迎在 Issue 里说说你踩过的坑。
